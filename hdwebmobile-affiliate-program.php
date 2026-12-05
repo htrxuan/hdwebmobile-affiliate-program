@@ -35,6 +35,7 @@ register_activation_hook(__FILE__, array(HDAFF_Activator::class, 'activate'));
 add_action('before_woocommerce_init', function () {
     if (class_exists('\Automattic\WooCommerce\Utilities\FeaturesUtil')) {
         \Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility('custom_order_tables', HDAFF_PLUGIN_FILE, true);
+        \Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility('cart_checkout_blocks', HDAFF_PLUGIN_FILE, true);
     }
 });
 
